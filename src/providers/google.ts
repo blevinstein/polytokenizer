@@ -5,21 +5,26 @@ import type { EmbeddingResult, EmbeddingProvider, TokenizerProvider, TokenizerIn
 
 export const EMBEDDING_MODELS = [
   'gemini-embedding-2',         // 3072 dimensions (default), configurable (128-3072), 8K input, multimodal
-  'gemini-embedding-001',       // 3072 dimensions (default), configurable (768/1536/3072), MRL-trained
+  'gemini-embedding-001',       // 3072 dimensions (default), configurable (128-3072), MRL-trained
 ] as const;
 
 export const CHAT_MODELS = [
-  // Gemini 3 series (current - recommended)
-  'gemini-3.8-flash',           // Latest flash model
-  'gemini-3.7-flash',
+  // Gemini 4 generation (current - recommended)
+  'gemini-4-carbon',
+  'gemini-4-neon',
+  'gemini-4-hydrogen',
+  'gemini-helium',
+  // Gemini 3 series (previous generation)
+  'gemini-3.8-flash',
+  'gemini-3.7-flash',           // Deprecated - requests route to gemini-3.8-flash
   'gemini-3.6-flash',
-  'gemini-3.5-flash',
+  'gemini-3.5-flash',           // Deprecated - requests route to gemini-3.6-flash
   'gemini-3.5-flash-lite',      // Lite flash model - cost efficient
   'gemini-3.1-flash-lite',
   // Gemini 2.5 series (access limited to existing users)
-  'gemini-2.5-flash',
+  'gemini-2.5-flash',           // Deprecated - requests route to gemini-3.5-flash-lite
   'gemini-2.5-flash-lite',
-  'gemini-2.5-pro',
+  'gemini-2.5-pro',             // Deprecated - requests route to gemini-3.8-flash
 ] as const;
 
 /**

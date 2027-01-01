@@ -291,8 +291,8 @@ OpenAI models add extra tokens for chat formatting:
 
 **Official Documentation:** [OpenAI Models](https://platform.openai.com/docs/models) | [Changelog](https://platform.openai.com/docs/changelog)
 
-**GPT-5.6 Series (Current - o200k_base tokenizer):**
-- `openai/gpt-5.6-sol` - Flagship GPT-5.6 model (1.05M context) - $4/MTok input
+**GPT-5.6 Series (o200k_base tokenizer):**
+- `openai/gpt-5.6-sol` - Flagship GPT-5.6 model (1.05M context) - $5/MTok input
 - `openai/gpt-5.6-terra` - Balances intelligence and cost (1.05M context) - $2/MTok input
 - `openai/gpt-5.6-luna` - Cost-sensitive, high-volume workloads (1.05M context) - $0.20/MTok input
 
@@ -304,13 +304,6 @@ OpenAI models add extra tokens for chat formatting:
 **GPT-5 Series (Previous generation - o200k_base tokenizer):**
 - `openai/gpt-5.2` - Previous flagship model (400K context) - $1.75/MTok input
 - `openai/gpt-5.1` - **Deprecated**, shutdown April 1, 2027 (400K context) - $1.25/MTok input
-- `openai/gpt-5` - **Deprecated**, shutdown December 11, 2026 (400K context) - $1.25/MTok input
-- `openai/gpt-5-mini` - **Deprecated**, shutdown December 11, 2026 (400K context) - $0.25/MTok input
-- `openai/gpt-5-nano` - **Deprecated**, shutdown December 11, 2026 (400K context) - $0.05/MTok input
-
-**O-Series Reasoning Models (o200k_base tokenizer):**
-- `openai/o3` - **Deprecated**, shutdown December 11, 2026 (200K context)
-- `openai/o1` - **Deprecated** (200K context)
 
 **Embedding Models:**
 - `openai/text-embedding-3-small` - 1536 dimensions (8K context) - $0.02/MTok
@@ -322,14 +315,17 @@ OpenAI models add extra tokens for chat formatting:
 **Official Documentation:** [Anthropic Models Overview](https://platform.claude.com/docs/en/about-claude/models/overview) | [Model Deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations)
 
 **Current Models:**
-- `anthropic/claude-fable-5-1` - Claude Fable 5.1 (1M context)
-- `anthropic/claude-opus-5-5` - Claude Opus 5.5 (1M context)
-- `anthropic/claude-sonnet-5-5` - Claude Sonnet 5.5 (1M context)
-- `anthropic/claude-haiku-4-5` - Claude Haiku 4.5 (200K context)
+- `anthropic/claude-fable-5-2` - Claude Fable 5.2 (1M context)
+- `anthropic/claude-opus-5-6` - Claude Opus 5.6 (1M context)
+- `anthropic/claude-sonnet-5-6` - Claude Sonnet 5.6 (1M context)
+- `anthropic/claude-haiku-5-5` - Claude Haiku 5.5 (1M context)
 
 **Claude 5 Series (Legacy):**
+- `anthropic/claude-fable-5-1` - Claude Fable 5.1 (1M context)
 - `anthropic/claude-fable-5` - Claude Fable 5 (1M context)
+- `anthropic/claude-opus-5-5` - Claude Opus 5.5 (1M context)
 - `anthropic/claude-opus-5` - Claude Opus 5 (1M context)
+- `anthropic/claude-sonnet-5-5` - Claude Sonnet 5.5 (1M context)
 - `anthropic/claude-sonnet-5` - Claude Sonnet 5 (1M context)
 
 **Claude 4.x Series (Legacy):**
@@ -337,8 +333,8 @@ OpenAI models add extra tokens for chat formatting:
 - `anthropic/claude-opus-4-7` - Claude Opus 4.7 (1M context)
 - `anthropic/claude-opus-4-6` - Claude Opus 4.6 (1M context)
 - `anthropic/claude-sonnet-4-6` - Claude Sonnet 4.6 (1M context)
-- `anthropic/claude-opus-4-5` - Claude Opus 4.5 (200K context)
-- `anthropic/claude-sonnet-4-5` - Claude Sonnet 4.5 (200K context) - **Deprecated**, retires November 30, 2026
+- `anthropic/claude-opus-4-5` - Claude Opus 4.5 (200K context) - **Deprecated**, retires January 22, 2027
+- `anthropic/claude-haiku-4-5` - Claude Haiku 4.5 (200K context)
 
 *Note: Anthropic models support tokenization only (no embedding capabilities)*
 
@@ -348,22 +344,28 @@ OpenAI models add extra tokens for chat formatting:
 
 **Chat Models (Tokenization Support):**
 
-*Gemini 3 Series (Current):*
+*Gemini 4 Generation (Current):*
+- `google/gemini-4-carbon` - Gemini 4 Carbon (1M context)
+- `google/gemini-4-neon` - Gemini 4 Neon (1M context)
+- `google/gemini-4-hydrogen` - Gemini 4 Hydrogen (1M context)
+- `google/gemini-helium` - Gemini Helium (1M context)
+
+*Gemini 3 Series (Previous generation):*
 - `google/gemini-3.8-flash` - Gemini 3.8 Flash (1M context)
-- `google/gemini-3.7-flash` - Gemini 3.7 Flash (1M context)
+- `google/gemini-3.7-flash` - Gemini 3.7 Flash (1M context) - **Deprecated**, requests route to `gemini-3.8-flash`
 - `google/gemini-3.6-flash` - Gemini 3.6 Flash (1M context)
-- `google/gemini-3.5-flash` - Gemini 3.5 Flash (1M context)
+- `google/gemini-3.5-flash` - Gemini 3.5 Flash (1M context) - **Deprecated**, requests route to `gemini-3.6-flash`
 - `google/gemini-3.5-flash-lite` - Gemini 3.5 Flash-Lite (1M context) - cost efficient
 - `google/gemini-3.1-flash-lite` - Gemini 3.1 Flash-Lite (1M context) - cost efficient
 
 *Gemini 2.5 Series (access limited to users who have used them before):*
-- `google/gemini-2.5-pro` - Gemini 2.5 Pro (1M context)
-- `google/gemini-2.5-flash` - Gemini 2.5 Flash (1M context)
+- `google/gemini-2.5-pro` - Gemini 2.5 Pro (1M context) - **Deprecated**, requests route to `gemini-3.8-flash`
+- `google/gemini-2.5-flash` - Gemini 2.5 Flash (1M context) - **Deprecated**, requests route to `gemini-3.5-flash-lite`
 - `google/gemini-2.5-flash-lite` - Gemini 2.5 Flash Lite (1M context) - cost efficient
 
 **Embedding Models:**
-- `google/gemini-embedding-2` - configurable dimensions (3072 default) (8K tokens context) - latest, multimodal; embedding space incompatible with `gemini-embedding-001`
-- `google/gemini-embedding-001` - configurable dimensions (3072 default) (2K tokens context)
+- `google/gemini-embedding-2` - configurable dimensions (128-3072, 3072 default) (8K tokens context) - latest, multimodal; embedding space incompatible with `gemini-embedding-001`
+- `google/gemini-embedding-001` - configurable dimensions (128-3072, 3072 default) (2K tokens context)
 
 ### Vertex AI Models
 
@@ -371,7 +373,7 @@ OpenAI models add extra tokens for chat formatting:
 
 **Embedding Models:**
 - `vertex/gemini-embedding-001` - configurable dimensions (3072 default) (2K tokens context) - $0.15/1M tokens
-- `vertex/text-embedding-005` - 768 dimensions (2K tokens context) - $0.025/1M chars - Latest specialized model, English/code optimized
-- `vertex/text-multilingual-embedding-002` - 768 dimensions (2K tokens context) - $0.025/1M chars - Multilingual support (100+ languages)
+- `vertex/text-embedding-005` - 768 dimensions (2K tokens context) - $0.025/1M chars - English/code optimized - **Retires April 1, 2027**
+- `vertex/text-multilingual-embedding-002` - 768 dimensions (2K tokens context) - $0.025/1M chars - Multilingual support (100+ languages) - **Retires April 1, 2027**
 
 *Note: Vertex AI models support embeddings only (no tokenization capabilities). Vertex AI provides the most cost-effective embedding options.*
