@@ -16,9 +16,9 @@ if (!model || !text) {
   console.error('Examples:');
   console.error('  tsx scripts/count-tokens.ts google/gemini-embedding-001 "Hello world"');
   console.error('  tsx scripts/count-tokens.ts google/gemini-2.5-flash "Test message"');
-  console.error('  tsx scripts/count-tokens.ts openai/gpt-5 "Hello world"');
+  console.error('  tsx scripts/count-tokens.ts openai/gpt-5.2 "Hello world"');
   console.error('  tsx scripts/count-tokens.ts openai/text-embedding-3-small "Test"');
-  console.error('  tsx scripts/count-tokens.ts anthropic/claude-sonnet-4-5 "Hello"');
+  console.error('  tsx scripts/count-tokens.ts anthropic/claude-sonnet-5-6 "Hello"');
   process.exit(1);
 }
 

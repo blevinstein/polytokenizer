@@ -112,7 +112,7 @@ describe('OpenAIProvider', () => {
       });
 
       it.skipIf(!hasApiKey)('should handle empty text', async () => {
-        const count = await countTokens('openai/gpt-5', '');
+        const count = await countTokens('openai/gpt-5.2', '');
         expect(count).toBe(0);
       });
 
@@ -120,8 +120,8 @@ describe('OpenAIProvider', () => {
         const shortText = 'Hello';
         const longText = 'Hello world this is a longer sentence with more words.';
         
-        const shortCount = await countTokens('openai/gpt-5', shortText);
-        const longCount = await countTokens('openai/gpt-5', longText);
+        const shortCount = await countTokens('openai/gpt-5.2', shortText);
+        const longCount = await countTokens('openai/gpt-5.2', longText);
         
         expect(longCount).toBeGreaterThan(shortCount);
       });

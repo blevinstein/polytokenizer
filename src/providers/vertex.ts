@@ -3,8 +3,8 @@ import type { EmbeddingResult, EmbeddingProvider, ProviderError } from '../types
 
 const EMBEDDING_MODELS = [
   'gemini-embedding-001',       // 3072 dimensions (default), configurable (768/1536/3072), MRL-trained
-  'text-embedding-005',         // 768 dimensions, 2048 tokens, English/code optimized
-  'text-multilingual-embedding-002', // 768 dimensions, multilingual
+  'text-embedding-005',         // 768 dimensions, 2048 tokens, English/code optimized - retires April 1, 2027
+  'text-multilingual-embedding-002', // 768 dimensions, multilingual - retires April 1, 2027
 ];
 
 const EMBEDDING_COSTS = {

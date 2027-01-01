@@ -9,7 +9,7 @@ export const EMBEDDING_MODELS = [
 ] as const;
 
 export const CHAT_MODELS = [
-  // GPT-5.6 series (current)
+  // GPT-5.6 series
   'gpt-5.6-sol',
   'gpt-5.6-terra',
   'gpt-5.6-luna',
@@ -19,13 +19,7 @@ export const CHAT_MODELS = [
   'gpt-5.4-mini',
   // GPT-5 series (previous generation)
   'gpt-5.2',
-  'gpt-5.1',      // Deprecated
-  'gpt-5',        // Deprecated
-  'gpt-5-mini',   // Deprecated
-  'gpt-5-nano',   // Deprecated
-  // O-series reasoning models
-  'o3',           // Deprecated
-  'o1',           // Deprecated
+  'gpt-5.1',      // Deprecated - shutdown April 1, 2027
 ] as const;
 
 const EMBEDDING_COSTS = {
